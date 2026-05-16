@@ -1,0 +1,10 @@
+{
+  "name": "paper-writing",
+  "version": "0.1.0",
+  "description": "经济金融会计类论文写作插件 - 包含Deep Research、Academic Paper、Academic Paper Reviewer、Academic Pipeline四大模块的多智能体学术研究系统",
+  "author": {
+    "name": "Academic Research Skills Team",
+    "email": "contact@academic-research-skills.github.io"
+  },
+  "repository": "https://github.com/academic-research-skills/paper-writing"
+}

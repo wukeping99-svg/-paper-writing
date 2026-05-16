@@ -1,0 +1,6 @@
+.claude/*.local.md
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.env
